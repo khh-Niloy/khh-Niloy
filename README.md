@@ -11,7 +11,7 @@ In the next 2–5 years, I aim to transition into an engineering leadership role
 Currently, I am learning system design, ai engineering
 
 ### 🚀 Portfolio : <a href="https://b5a7-portfolio.vercel.app/" target="_blank">portfolio</a>
-### 📄 Resume : <a href="https://drive.google.com/drive/u/0/folders/1cKvTpc3-C403RWrv_oh5h6Qt5pChlvuu" target="_blank">hasib_hossain_niloy_software_developer</a>
+### 📄 Resume : <a href="https://drive.google.com/file/d/1V735aGDy39I1LvaMJCAzI_8i_BBsLymm/view" target="_blank">hasib_hossain_niloy_software_developer</a>
 ## Contact with me
 
 - **Email:** [khhniloy0@gmail.com](mailto:khhniloy0@gmail.com)  
